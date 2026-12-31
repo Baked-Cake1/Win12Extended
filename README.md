@@ -1,194 +1,195 @@
-# Windows 12 网页版
+# Windows 12 Web Edition
 
-> **🎉🎉Windows 12 网页版一周岁生日快乐！`o(^o^)o`**
-> **向在座的各位的支持表示诚挚的感谢！**
-
-```
-千古有冬夏，一载经春秋。破浪长风扶摇起，夜深星源起处。
-天涯何处觅知音，春秋冬夏君相昔。
-一路有你，纵冰塞黄河，雪满太行，不畏，丈夫未可轻年少。
-愿我如星君如月，夜夜流光相皎洁。
-
-感念一年来大家的支持与鼓励，批评和建议。
-Windows 12 的明天在大家的努力下会更灿烂美好！
-————星源 23/8/28
-```
-
----
-
-> 作者今年初三了，不会做什么功能的更新了。维护和继续开发交给我们的 @User782Tec，详见 [公告](https://github.com/tjy-gitnub/win12/wiki/%E5%85%AC%E5%91%8A-Notices)。
+> **🎉🎉 Happy 1st Birthday to Windows 12 Web Edition! `o(^o^)o`**
+> **Our sincere thanks to everyone here for your support!**
 
 ```
-寒窗苦读九春秋，一朝定乾坤。
-山岭越尽云雾散，霞光终万道。
-待蟾折桂题金榜，再叙一载过往！
-后会有期，明年再见，各位朋友，洒家告辞！
-————星源 23/8/30
+Winter and summer have cycled since ancient times; one year has run its course through spring and autumn.
+Riding the long wind that breaks the waves, soaring up on high — deep in the night is where Xingyuan, "the Star Source", first rose.
+Where at the ends of the earth could one seek a kindred spirit? Through spring, autumn, winter and summer, you have been there.
+With you along the way — though ice chokes the Yellow River and snow buries the Taihang Mountains, there is nothing to fear; one must never look down on the young.
+May I be the star and you the moon, night after night our flowing light shining bright upon each other.
+
+Grateful for everyone's support and encouragement, your criticism and your suggestions over this past year.
+With everyone's efforts, the tomorrow of Windows 12 will be even more brilliant!
+— Xingyuan, 23/8/28
 ```
 
 ---
 
-> 🎉🎉项目在 GitHub 上突破✨3.6k✨stars✨啦！芜湖🎊🎈`o(^o^)o`
-> 向在座的各位的支持表示诚挚的感谢！
+> The author has entered the third year of junior high (Grade 9) this year, so there won't be many new feature updates. Maintenance and continued development have been handed over to our @User782Tec — see the [Announcement](https://github.com/tjy-gitnub/win12/wiki/%E5%85%AC%E5%91%8A-Notices) for details.
+
+```
+Nine years of hard study by the cold window, and one morning will decide it all.
+Once every mountain ridge has been crossed, the clouds and mists will scatter and ten thousand rays of dawn will break through.
+Wait until I pluck the laurel at the Moon Palace and see my name upon the golden list — then we shall talk over this past year once more!
+We shall meet again — see you next year, my friends. I take my leave!
+— Xingyuan, 23/8/30
+```
 
 ---
 
-- [Windows 12 网页版](#windows-12-网页版)
-  - [前前言](#前前言)
-  - [前言](#前言)
-    - [特别感谢](#特别感谢)
-  - [效果展示](#效果展示)
-  - [在线体验](#在线体验)
-  - [安装和使用](#安装和使用)
-  - [前景规划](#前景规划)
-  - [开源说明](#开源说明)
-  - [贡献须知](#贡献须知)
+> 🎉🎉 The project has passed ✨3.6k✨ stars✨ on GitHub! Woohoo 🎊🎈 `o(^o^)o`
+> **Our sincere thanks to everyone here for your support!**
 
-## 前前言
+---
 
-最近（不久之前）看到有一些冒充我们的，在此做个声明：
+- [Windows 12 Web Edition](#windows-12-web-edition)
+  - [Pre-Preface](#pre-preface)
+  - [Preface](#preface)
+    - [Special Thanks](#special-thanks)
+  - [Screenshots](#screenshots)
+  - [Online Demo](#online-demo)
+  - [Installation and Usage](#installation-and-usage)
+  - [Roadmap](#roadmap)
+  - [Open Source Notice](#open-source-notice)
+  - [Contribution Guidelines](#contribution-guidelines)
 
-我们项目是由 tjy-gitnub（初三），NB-group（预备），782（初一），三位开发者共同开发的！
+## Pre-Preface
 
-我们只在 GitHub、Bilibili 和爱发电上有官方账号！
+Recently (not long ago) we noticed some people impersonating us, so we'd like to make a statement here:
 
-GitHub：
+This project is jointly developed by three developers: tjy-gitnub (Grade 9), NB-group (preparatory year) and 782 (Grade 7)!
 
-去贡献者里看一下吧~
+We only have official accounts on GitHub, Bilibili and Afdian!
 
-Bilibili：
+GitHub:
 
-tjy-gitnub：
+Just take a look at the contributors list~
+
+Bilibili:
+
+tjy-gitnub:
 
 ![image](https://github.com/tjy-gitnub/win12/assets/121747915/6b13f81a-2a33-4265-abee-44c3796c2817)
 
-NB-group：
+NB-group:
 
 ![image](https://github.com/tjy-gitnub/win12/assets/121747915/9dad6cac-e0e7-44b3-975e-41eaf33520dd)
 
-782：
+782:
 
 ![image](https://github.com/tjy-gitnub/win12/assets/121747915/e475890f-010d-4e47-9ac6-fd4abad26218)
 
-爱发电：
+Afdian:
 
-全世界唯一可以捐款的官方账号！擦亮你的双眼！不要给其他人捐款！
+The only official account in the world that accepts donations! Keep your eyes open! Do not donate to anyone else!
 
 ![image](https://github.com/tjy-gitnub/win12/assets/121747915/c4a7e71c-ac41-4ab5-ba87-967d188ca2cc)
 
-链接：https://afdian.net/a/qstudio?tab=feed
+Link: https://afdian.net/a/qstudio?tab=feed
 
-**我们的项目及源代码绝对不进行强制收费！如果看到售卖本项目且没有注明原项目链接的，或违反EPL-2.0开源协议及本项目开源说明的，欢迎举报！**
+**Our project and its source code are absolutely free of charge! If you see someone selling this project without crediting the original project link, or violating the EPL-2.0 open source license or this project's Open Source Notice, please report it!**
 
-## 前言
+## Preface
 
-最近（很久以前）看到 Windows 12 概念版（Powered by PowerPoint）后深受启发，决定做一个 Windows 12 网页版，就像 [Windows 11 网页版](https://win11.blueedge.me/) 一样。
+A while back (quite a long time ago), after seeing the Windows 12 concept (Powered by PowerPoint), I was deeply inspired and decided to build a Windows 12 web edition, just like [Windows 11 Web Edition](https://win11.blueedge.me/).
 
-参考 [前景规划](#前景规划)。
+See the [Roadmap](#roadmap).
 
-精美的 ui 设计，流畅丰富的动画，各种高级的功能（相较于网页版）。
+Beautiful UI design, smooth and rich animations, and all kinds of advanced features (compared with the web version).
 
-> 移动端适配不太完善，开桌面版网站凑合着用吧 `>v-)o`
+> Mobile support isn't quite complete yet — please make do with the desktop version of the site `>v-)o`
 
-### 特别感谢
+### Special Thanks
 
-特别感谢以下赞助者:
+Special thanks to the following sponsors:
 
-- CursoR_光标（<https://afdian.net/a/cursor>）
-- Baymax（<https://afdian.net/u/a131cd504dea11eeb6be5254001e7c00>）
+- CursoR_光标 (<https://afdian.net/a/cursor>)
+- Baymax (<https://afdian.net/u/a131cd504dea11eeb6be5254001e7c00>)
 
-在此对以上赞助者表示公开鸣谢！
+Our public thanks to the sponsors above!
 
-## 效果展示
+## Screenshots
 
-> 新的版本有很多变化，仅供参考，请以实物为准（你点一下 [这里](https://tjy-gitnub.github.io/win12/desktop.html) 就知道了啊，不麻烦`-_-)o` ）
+> The new version has a lot of changes — these are for reference only, please refer to the actual product (just click [here](https://tjy-gitnub.github.io/win12/desktop.html) and you'll see, it's no trouble `-_-)o` )
 
 ![image](https://tjy-gitnub.github.io/win12/img/start-menu.png)
 
-*开始菜单*
+*Start menu*
 
 ![image](https://tjy-gitnub.github.io/win12/img/colorful-apps.png)
 
-*丰富的应用*
+*Rich variety of apps*
 
 ![image](https://tjy-gitnub.github.io/win12/img/dark-mode.png)
 
-*深色模式*
+*Dark mode*
 
 ![image](https://tjy-gitnub.github.io/win12/img/ai-copilot.png)
 
 *AI Copilot*
 
-## 在线体验
+## Online Demo
 
-[在线预览](https://tjy-gitnub.github.io/win12/desktop.html)
+[Live preview](https://tjy-gitnub.github.io/win12/desktop.html)
 
-有点慢，稍等一下~
+It's a bit slow, please wait a moment~
 
-## 安装和使用
+## Installation and Usage
 
-下载代码，无需安装，打开 desktop.html 即可。
+Download the code — no installation required, just open desktop.html.
 
-## 前景规划
+## Roadmap
 
-关于该项目的路径规划:
+The roadmap for this project:
 
-- [x] 基本功能与应用
-- [x] 外观整体优化
-- [x] 加入特效
-- [x] 窗口功能
-- [x] 应用完善
-- [x] 添加更多个性化方面的设置
-- [x] 添加 Edge 应用
-- [ ] 为更多应用添加标签页
-- [x] 完善小组件，添加到桌面等功能
-- [x] 动态壁纸
-- [ ] 更多任务栏的自定义
-- [ ] 丰富应用生态，添加 Microsoft Store
-- [ ] 完善设置及 Windows 更新
+- [x] Basic features and apps
+- [x] Overall visual polish
+- [x] Add effects
+- [x] Window functionality
+- [x] Improve apps
+- [x] Add more personalization settings
+- [x] Add the Edge app
+- [ ] Add tabs to more apps
+- [x] Improve widgets, add "pin to desktop" and other features
+- [x] Dynamic wallpapers
+- [ ] More taskbar customization
+- [ ] Enrich the app ecosystem, add Microsoft Store
+- [ ] Improve Settings and Windows Update
 
-下面是一些...呃......畅..想 `~o~)/`：
+And below are some... uh...... wild ideas `~o~)/`:
 
-- [x] 建立文件系统
-- [ ] 建立自己的可执行文件机制
-- [ ] 将 .exe 文件转化并执行
-- [ ] 提供更多 api 供应用调用
-- [x] 内置浏览器内核，成为应用
-- [ ] 将项目更名为 "Windows 12"
-- [ ] 封装到 Windows 系统中
-- [ ] 将启动程序设为此应用
-- [ ] 去除多余系统功能，封装成独立的操作系统
-- [ ] 将项目更名为 "Doswin 1.0"
-- [ ] 适配量子计算机
-- [x] 接入chatgpt
-- [ ] 将项目更名为 "550W"
+- [x] Build a file system
+- [ ] Build our own executable file mechanism
+- [ ] Convert and run .exe files
+- [ ] Provide more APIs for apps to call
+- [x] Built-in browser engine, as an app
+- [ ] Rename the project to "Windows 12"
+- [ ] Package it into the Windows system
+- [ ] Make this app the boot program
+- [ ] Remove unnecessary system features and package it as a standalone operating system
+- [ ] Rename the project to "Doswin 1.0"
+- [ ] Adapt it for quantum computers
+- [x] Integrate ChatGPT
+- [ ] Rename the project to "550W"
 
-## 开源说明
+## Open Source Notice
 
-本项目作者：谭景元（tjy-gitnub）
+Author of this project: Tan Jingyuan (tjy-gitnub)
 
-本项目链接：<https://github.com/tjy-gitnub/win12>
+Project link: <https://github.com/tjy-gitnub/win12>
 
-此项目是一个开源项目。此项目使用 EPL v2.0 开源许可。开源许可是具有法律效力的合同，请自觉遵守开源许可，尊重他人劳动。
+This is an open source project. It is licensed under the EPL v2.0 open source license. An open source license is a legally binding contract — please comply with the license and respect the work of others.
 
-根据许可，你可以对该项目进行传播、分发、修改以及二次发布，包括个人和商业用途，但我方不鼓励一切商业用途。
+Under the license, you may circulate, distribute, modify and re-publish this project, including for personal and commercial use, but we do not encourage any commercial use whatsoever.
 
-您必须给出源码来源，**包括作者，项目链接**（见上）等，必须使用相同的协议开源。
+You must credit the source, **including the author and project link** (see above), and must release it as open source under the same license.
 
-若此项目的源码作为项目的一部分与你私有的源码一起发布时，你可以使用其它协议，**但要声明 EPL 部分的内容并声明此部分继续遵循 EPL 协议**。
+If the source code of this project is released as part of a project together with your own private source code, you may use a different license, **but you must identify the EPL-licensed portion and state that this portion continues to be governed by the EPL license**.
 
-不是在该项目基础上进行增加、修改的，仅参考源码的，不需要开源，但也仅供学习用途。
+If you only reference the source code without building on or modifying this project, you are not required to open source your work, but it is for learning purposes only.
 
-由于近期发现大量滥用行为，在此规定附加条例：
+Due to a large amount of abuse discovered recently, the following additional terms are stipulated:
 
-- 任何使用本项目者，必须在介绍里附上原作者及项目链接，不得故意隐瞒原项目中的署名信息、原作者或项目链接，不得限制查看原项目中的署名信息、原作者或项目链接，且不得修改原项目中的署名信息；
+- Anyone using this project must include the original author and project link in their description, must not deliberately conceal the attribution information, original author or project link of the original project, must not restrict access to the attribution information, original author or project link of the original project, and must not modify the attribution information of the original project;
 
-- 将本项目用于商业用途者，需要**标明原作者及项目链接**，且**必须**以 EPL 协议开源。未经修改的源代码**不得用于**商业用途；
+- Anyone using this project for commercial purposes must **clearly indicate the original author and project link** and **must** release it as open source under the EPL license. Unmodified source code **must not be used** for commercial purposes;
 
-- 任何使用本项目者，不得移除或故意隐藏、限制查看本声明；
+- Anyone using this project must not remove or deliberately hide or restrict access to this notice;
 
-- 请您遵守上述规定，我方有权通过法律手段进行合法维权。
+- Please comply with the above rules; we reserve the right to defend our rights through legal means.
 
-## 贡献须知
+## Contribution Guidelines
 
-详情请见 [贡献指南](./CONTRIBUTING.md)。
+For details, see the [Contributing Guide](./CONTRIBUTING.md).
